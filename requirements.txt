@@ -1,0 +1,11 @@
+Flask>=2.2
+python-telegram-bot>=20.0
+aiogram>=3.0
+python-dotenv>=1.0
+telegram_webapp_auth
+requests>=2.31
+aiohttp>=3.8
+nest_asyncio
+telethon
+opentele
+pyrogram
